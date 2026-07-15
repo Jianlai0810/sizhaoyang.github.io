@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>司朝阳 | 个人主页</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family:
+        -apple-system, BlinkMacSystemFont,
+        "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      color: #24292f;
+      background: #f6f8fa;
+    }
+
+    .container {
+      width: min(900px, 92%);
+      margin: 60px auto;
+    }
+
+    .card {
+      padding: 48px;
+      background: white;
+      border: 1px solid #d0d7de;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(140, 149, 159, 0.15);
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #d0d7de;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 36px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #d8dee4;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: #57606a;
+      font-size: 18px;
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 6px 12px 6px 0;
+      padding: 8px 16px;
+      color: white;
+      text-decoration: none;
+      background: #0969da;
+      border-radius: 8px;
+    }
+
+    .links a:hover {
+      background: #0550ae;
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 4px;
+      padding: 4px 10px;
+      background: #ddf4ff;
+      border-radius: 20px;
+      color: #0969da;
+    }
+
+    .publication {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #6e7781;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 28px;
+      }
+
+      .profile {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <section class="card">
+
+      <div class="profile">
+        <!-- 将 avatar.jpg 上传到仓库即可显示头像 -->
+        <img class="avatar" src="avatar.jpg" alt="个人头像">
+
+        <div>
+          <h1>司朝阳</h1>
+          <p class="subtitle">
+            研究方向：大语言模型一致性、强化学习与自然语言处理
+          </p>
+
+          <div class="links">
+            <a href="https://github.com/你的用户名">GitHub</a>
+            <a href="mailto:你的邮箱">Email</a>
+            <a href="#">Google Scholar</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>关于我</h2>
+      <p>
+        我目前主要研究大语言模型在语义等价 Prompt 下的输出一致性，
+        包括 paraphrase consistency、GRPO、奖励建模和鲁棒性评测。
+      </p>
+
+      <h2>研究方向</h2>
+      <div>
+        <span class="tag">Large Language Models</span>
+        <span class="tag">Reinforcement Learning</span>
+        <span class="tag">Consistency</span>
+        <span class="tag">Natural Language Processing</span>
+      </div>
+
+      <h2>论文与项目</h2>
+
+      <div class="publication">
+        <strong>项目名称或论文标题</strong><br>
+        简要介绍项目的研究问题、方法和实验结果。<br>
+        <a href="#">论文</a> ·
+        <a href="#">代码</a> ·
+        <a href="#">数据集</a>
+      </div>
+
+      <div class="publication">
+        <strong>LLM Paraphrase Consistency Optimization</strong><br>
+        使用 Group Relative Policy Optimization 提升模型面对语义等价问题时的回答一致性。
+      </div>
+
+      <h2>联系方式</h2>
+      <p>
+        Email：your-email@example.com
+      </p>
+
+    </section>
+
+    <footer>
+      © 2026 司朝阳 · Hosted by GitHub Pages
+    </footer>
+  </main>
+</body>
+</html>
